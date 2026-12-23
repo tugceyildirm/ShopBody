@@ -4,37 +4,56 @@ ShopBody is a full-stack shopping list application that allows users to create a
 
 ## 📸 Project Screenshots
 
-### Shopping List Management
+### 1. Shopping List Management
 
-Create multiple shopping lists, organize products, and manage list details.
+**Shopping Lists**  
+View and manage all created shopping lists in one place.
 
 ![Shopping Lists](pic/lists.png)
 
+**Shopping List Details**  
+View products, quantities, and details within a selected shopping list.
+
 ![Shopping List Details](pic/list.png)
+
+**Create New List**  
+Create a new shopping list and organize it according to your needs.
 
 ![Create New List](pic/new-list.png)
 
-### Purchase & Payment Tracking
+### 2. Purchase & Payment Tracking
 
-Track purchased products and see which collaborator paid for each item.
+**Purchase and Payment Details**  
+View purchased products and track which collaborator paid for each item.
 
 ![Purchase and Payment Tracking](pic/pay-list.png)
 
-### Product Management
+### 3. Product Management
 
-Browse the shared product pool, organize products by category, and save frequently used items.
+**Product Pool**  
+Browse the shared product pool and add available products to shopping lists.
 
 ![Product Pool](pic/product-pool.png)
 
+**Favorite Products**  
+Save frequently used products for quick access.
+
 ![Favorite Products](pic/favorite.png)
 
-![Category Management](pic/category.png)
+**Product Categories**  
+Browse and organize products through categories.
 
-### Price Comparison & User Profile
+![Product Categories](pic/category.png)
 
-Compare product prices, review historical price trends, and manage personal account information.
+### 4. Price Comparison & User Profile
+
+**Price Comparison**  
+Compare product prices and review historical price changes.
 
 ![Price Comparison](pic/price.png)
+
+**User Profile**  
+View and manage personal account information.
 
 ![User Profile](pic/profile.png)
 
@@ -58,12 +77,11 @@ Compare product prices, review historical price trends, and manage personal acco
 
 ## 💻 Technical Highlights
 
-- Designed and implemented REST API endpoints for application operations.
-- Developed relational database models using PostgreSQL and Prisma ORM.
+- Developed REST API endpoints for application operations.
+- Designed relational database models using PostgreSQL and Prisma ORM.
 - Implemented authentication and owner/collaborator-based authorization.
 - Integrated Socket.IO with a custom Next.js server for real-time collaboration.
-- Implemented purchase history, activity logging, and price analysis operations.
-- Developed data-driven product suggestion mechanisms.
+- Implemented purchase history, activity logging, and price analysis.
 
 ## 👩‍💻 Project Information
 
