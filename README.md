@@ -1,59 +1,59 @@
 # 🛒 ShopBody | Collaborative Shopping List Application
 
-ShopBody is a full-stack shopping list application that allows users to create and manage shopping lists, share them with others, and collaborate in real time. It also provides product management, purchase tracking, price comparison, and shopping suggestions.
+ShopBody is a full-stack shopping list application that allows users to create and manage shopping lists, share them with others, and collaborate in real time. It also provides product management, purchase and payment tracking, monthly spending analytics, and price comparison.
 
 ## 📸 Project Screenshots
 
 ### 1. Shopping List Management
 
 **Shopping Lists**  
-View and manage all created shopping lists in one place.
+View and manage all created and shared shopping lists in one place.
 
 ![Shopping Lists](pic/lists.png)
 
 **Shopping List Details**  
-View products, quantities, and details within a selected shopping list.
+View products, quantities, notes, and purchase status within a selected shopping list.
 
 ![Shopping List Details](pic/list.png)
 
-**Create New List**  
-Create a new shopping list and organize it according to your needs.
+**Create New List (Dark Mode)**  
+Create a new shopping list from selected products and define quantities and optional notes before saving.
 
 ![Create New List](pic/new-list.png)
 
 ### 2. Purchase & Payment Tracking
 
-**Purchase and Payment Details**  
-View purchased products and track which collaborator paid for each item.
+**Members & Payment Breakdown**  
+View list members with role permissions (`creator`, `edit`, `view`), total spending, and per-person payment distribution with percentage shares.
 
 ![Purchase and Payment Tracking](pic/pay-list.png)
+
+**Price Entry Modal (Dark Mode)**  
+Log optional item prices when marking a product as purchased, or skip price entry directly.
+
+![Price Entry Modal](pic/price.png)
 
 ### 3. Product Management
 
 **Product Pool**  
-Browse the shared product pool and add available products to shopping lists.
+Browse the unified product pool, search items, filter by favorites, and add products to new or existing shopping lists.
 
 ![Product Pool](pic/product-pool.png)
 
 **Favorite Products**  
-Save frequently used products for quick access.
+Filter the product pool to show only favorited items (marked with filled heart icons) for quick multi-selection, with a toggle to return to all products.
 
 ![Favorite Products](pic/favorite.png)
 
 **Product Categories**  
-Browse and organize products through categories.
+Filter and organize products through color-coded categories.
 
 ![Product Categories](pic/category.png)
 
-### 4. Price Comparison & User Profile
+### 4. User Profile & Analytics
 
-**Price Comparison**  
-Compare product prices and review historical price changes.
-
-![Price Comparison](pic/price.png)
-
-**User Profile**  
-View and manage personal account information.
+**User Profile, Spending Trends & Price Analysis**  
+View personal account information, summary metrics, monthly spending trend charts, and price comparison analysis.
 
 ![User Profile](pic/profile.png)
 
@@ -67,13 +67,14 @@ View and manage personal account information.
 
 ## ✨ Key Features
 
-- Shopping list creation and management.
-- List sharing with view and edit permissions.
+- Shopping list creation and management with quantities and optional notes.
+- List sharing with `view` and `edit` collaborator permissions.
 - Real-time updates for shared list collaborators.
-- Product pool, favorites, and category management.
-- Purchase and individual payment tracking.
-- Product price comparison and historical trends.
-- Shopping suggestions based on purchase history and frequently associated products.
+- Unified product pool, favorites, and color-coded category filtering.
+- Purchase and individual payment tracking with percentage breakdowns.
+- Optional price logging modal when completing purchases.
+- Monthly spending trend charts and price comparison analysis.
+- Light & Dark mode support across the interface.
 
 ## 💻 Technical Highlights
 
@@ -81,7 +82,7 @@ View and manage personal account information.
 - Designed relational database models using PostgreSQL and Prisma ORM.
 - Implemented authentication and owner/collaborator-based authorization.
 - Integrated Socket.IO with a custom Next.js server for real-time collaboration.
-- Implemented purchase history, activity logging, and price analysis.
+- Implemented purchase history, activity logging, and spending/price analytics.
 
 ## 👩‍💻 Project Information
 
