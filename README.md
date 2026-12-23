@@ -1,91 +1,72 @@
 # 🛒 ShopBody | Collaborative Shopping List Application
 
-ShopBody is a full-stack shopping list application that allows users to create and manage shopping lists, share them with others, and collaborate in real time. It also provides product management, purchase and payment tracking, monthly spending analytics, and price comparison.
+ShopBody is a full-stack application for creating shopping lists, sharing them with others, and collaborating in real time, with payment tracking and spending analytics.
 
-## 📸 Project Screenshots
-
-### 1. Shopping List Management
-
-**Shopping Lists**  
-View and manage all created and shared shopping lists in one place.
-
-![Shopping Lists](pic/lists.png)
-
-**Shopping List Details**  
-View products, quantities, notes, and purchase status within a selected shopping list.
-
-![Shopping List Details](pic/list.png)
-
-**Create New List (Dark Mode)**  
-Create a new shopping list from selected products and define quantities and optional notes before saving.
-
-![Create New List](pic/new-list.png)
-
-### 2. Purchase & Payment Tracking
-
-**Members & Payment Breakdown**  
-View list members with role permissions (`creator`, `edit`, `view`), total spending, and per-person payment distribution with percentage shares.
-
-![Purchase and Payment Tracking](pic/pay-list.png)
-
-**Price Entry Modal (Dark Mode)**  
-Log optional item prices when marking a product as purchased, or skip price entry directly.
-
-![Price Entry Modal](pic/price.png)
-
-### 3. Product Management
-
-**Product Pool**  
-Browse the unified product pool, search items, filter by favorites, and add products to new or existing shopping lists.
-
-![Product Pool](pic/product-pool.png)
-
-**Favorite Products**  
-Filter the product pool to show only favorited items (marked with filled heart icons) for quick multi-selection, with a toggle to return to all products.
-
-![Favorite Products](pic/favorite.png)
-
-**Product Categories**  
-Filter and organize products through color-coded categories.
-
-![Product Categories](pic/category.png)
-
-### 4. User Profile & Analytics
-
-**User Profile, Spending Trends & Price Analysis**  
-View personal account information, summary metrics, monthly spending trend charts, and price comparison analysis.
-
-![User Profile](pic/profile.png)
-
-## 🛠️ Tech Stack
-
-- **Frontend:** Next.js 15, React 19, TypeScript, Tailwind CSS
-- **Backend:** Node.js, Next.js API Routes
-- **Database:** PostgreSQL, Prisma ORM
-- **Authentication:** NextAuth.js, bcryptjs
-- **Real-Time Communication:** Socket.IO
+> The application interface is in Turkish. This repository is a project showcase; the source code is maintained separately and is not publicly available.
 
 ## ✨ Key Features
 
-- Shopping list creation and management with quantities and optional notes.
-- List sharing with `view` and `edit` collaborator permissions.
-- Real-time updates for shared list collaborators.
-- Unified product pool, favorites, and color-coded category filtering.
-- Purchase and individual payment tracking with percentage breakdowns.
-- Optional price logging modal when completing purchases.
-- Monthly spending trend charts and price comparison analysis.
-- Light & Dark mode support across the interface.
+- **Shared lists:** Create lists with quantities and notes, and share them with `view` or `edit` permissions.
+- **Real-time collaboration:** Collaborators on a shared list receive updates in real time.
+- **Product management:** A unified product pool with search, favorites, and color-coded categories.
+- **Payment tracking:** Optional price logging at purchase time and a per-person breakdown with percentages.
+- **Analytics:** Monthly spending trends and price comparison.
+- **Light & dark mode** across the interface.
+
+## 🛠️ Tech Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | Next.js 15, React 19, TypeScript, Tailwind CSS |
+| Backend | Node.js, Next.js API Routes |
+| Database | PostgreSQL, Prisma ORM |
+| Authentication | NextAuth.js, bcryptjs |
+| Real-time | Socket.IO |
+
+## 📸 Screenshots
+
+### Shopping Lists
+
+View all your own and shared lists in one place.
+
+<img src="pic/lists.png" alt="Overview of shopping lists" width="600">
+
+| List Details | Create New List (Dark Mode) |
+|:---:|:---:|
+| <img src="pic/list.png" alt="Items in a shopping list" width="320"> | <img src="pic/new-list.png" alt="Creating a new list" width="320"> |
+| Products, quantities, notes, and purchase status | Set quantities and optional notes for selected products |
+
+### Purchase & Payment Tracking
+
+Members have one of three roles (`creator`, `edit`, `view`). Total spending is broken down per person.
+
+<img src="pic/pay-list.png" alt="List members and payment breakdown" width="360">
+
+When marking an item as purchased, you can log its price or skip that step.
+
+<img src="pic/price.png" alt="Price entry dialog in dark mode" width="700">
+
+### Product Management
+
+| Product Pool | Favorites | Categories |
+|:---:|:---:|:---:|
+| <img src="pic/product-pool.png" alt="Product pool" width="250"> | <img src="pic/favorite.png" alt="Favorite products" width="250"> | <img src="pic/category.png" alt="Category filter" width="250"> |
+| Search products and add them to new or existing lists | Show only favorites and select several at once | Filter by color-coded category |
+
+### Profile & Analytics
+
+Account summary and monthly spending trends. Price comparison becomes available once the same product has been purchased more than once.
+
+<img src="pic/profile.png" alt="User profile with spending chart" width="600">
 
 ## 💻 Technical Highlights
 
-- Developed REST API endpoints for application operations.
-- Designed relational database models using PostgreSQL and Prisma ORM.
-- Implemented authentication and owner/collaborator-based authorization.
-- Integrated Socket.IO with a custom Next.js server for real-time collaboration.
-- Implemented purchase history, activity logging, and spending/price analytics.
+- REST API endpoints for application operations.
+- Relational data model designed with PostgreSQL and Prisma ORM.
+- Authentication with owner/collaborator-based authorization.
+- Socket.IO integrated with a custom Next.js server.
+- Purchase history and activity logging.
 
-## 👩‍💻 Project Information
+## 👩‍💻 About
 
-ShopBody was individually developed as a full-stack application, covering frontend and backend development, database design, authentication, and real-time communication.
-
-This repository serves as a project showcase. The source code is maintained separately and is not publicly available.
+Developed individually, covering frontend, backend, database design, authentication, and real-time communication.
